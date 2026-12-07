@@ -1,0 +1,8 @@
+*.vcf
+*.vcf.gz
+*.fasta
+*.fa
+*.treefile
+*.aln.fa
+*.fq
+*:Zone.Identifier
